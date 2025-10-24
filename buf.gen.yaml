@@ -42,6 +42,8 @@ plugins:
 #    out: frontend/src/protogen
 #    opt: target=ts
 #    include_imports: true
+
+  # https://github.com/vallahaye/connect-gateway v0.11.0 ?
   - local: protoc-gen-connect-gateway
     out: backend/pkg/protogen
     opt: paths=source_relative
